@@ -30,7 +30,7 @@ This project relies purely on Python's standard library. No external dependencie
 
 **1. Clone the repository:**
 ```bash
-git clone https://
+git clone https://github.com/AbdelrahmanELBORGY/Connect-4-Game-AI.git
 ```
 **2. Run the graphical interface:**
 
