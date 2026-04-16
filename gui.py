@@ -355,7 +355,7 @@ class Connect4GUI:
             self.time_var.set(f"AI Time: {elapsed_ms:.2f} ms")
             
             if self.depth <= 4:
-                print_tree(self.root_node_cache, K=self.depth)
+                print_tree(self.root_node_cache)
 
             if next_node is None:
                 self.end_game()
